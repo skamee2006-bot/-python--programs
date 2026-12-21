@@ -1,0 +1,344 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyPWRAH3wIH9z/TLya/VffNq",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/skamee2006-bot/-python--programs/blob/main/Chapter6\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "id": "44UuUtfoOzDl"
+      },
+      "outputs": [],
+      "source": [
+        "1 write a program to find the greatest of four numbers entered by the user"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "a = int(input(\"Enter first number: \"))\n",
+        "b = int(input(\"Enter second number: \"))\n",
+        "c = int(input(\"Enter third number: \"))\n",
+        "d = int(input(\"Enter fourth number: \"))\n",
+        "\n",
+        "if a > b and a > c and a > d:\n",
+        "    print(\"Greatest number is:\", a)\n",
+        "elif b > a and b > c and b > d:\n",
+        "    print(\"Greatest number is:\", b)\n",
+        "elif c > a and c > b and c > d:\n",
+        "    print(\"Greatest number is:\", c)\n",
+        "else:\n",
+        "    print(\"Greatest number is:\", d)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "YHAG68-aPRiP",
+        "outputId": "7fc8c92c-1d9e-4385-dbb2-f5d420efbeed"
+      },
+      "execution_count": 1,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter first number: 10\n",
+            "Enter second number: 30\n",
+            "Enter third number: 50\n",
+            "Enter fourth number: 60\n",
+            "Greatest number is: 60\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "2 write a program to findout whether a student as passed or failed if it requires a total of 40% and at least 33% in each subject to pass.Assume 3subjects and take marks as an input from the user"
+      ],
+      "metadata": {
+        "id": "gSEQBwswPqEg"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "m1 = int(input(\"Enter marks of subject 1: \"))\n",
+        "m2 = int(input(\"Enter marks of subject 2: \"))\n",
+        "m3 = int(input(\"Enter marks of subject 3: \"))\n",
+        "\n",
+        "total_percentage = (m1 + m2 + m3) / 300 * 100\n",
+        "\n",
+        "if total_percentage >= 40 and m1 >= 33 and m2 >= 33 and m3 >= 33:\n",
+        "    print(\"Congratulations! You are passed.\")\n",
+        "else:\n",
+        "    print(\"Sorry! You are failed.\")\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "_ez_J5iTQ4H5",
+        "outputId": "70429d78-dc80-4786-ad78-2bd873a4dee6"
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter marks of subject 1: 55\n",
+            "Enter marks of subject 2: 65\n",
+            "Enter marks of subject 3: 40\n",
+            "Congratulations! You are passed.\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "3 A spam comment is defined as a text containing following key words:\n",
+        "\"Make a lot of money\",\"Buy now \",\"Subscribe this\"\n",
+        ",\"click this\".write a program to detect these spams"
+      ],
+      "metadata": {
+        "id": "iNcaXMdzRAZ-"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "comment = input(\"Enter your comment: \")\n",
+        "\n",
+        "if (\"Make a lot of money\" in comment or\n",
+        "    \"Buy now\" in comment or\n",
+        "    \"Subscribe this\" in comment or\n",
+        "    \"click this\" in comment):\n",
+        "    print(\"This comment is Spam!\")\n",
+        "else:\n",
+        "    print(\"This comment is not Spam.\")\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "S8QBFghkR1ze",
+        "outputId": "fa9d19ae-6432-45c3-9b8a-5f94582c26f7"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter your comment: Buy now and get free gift\n",
+            "This comment is Spam!\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "4 write a program to find whether a given username contians less than 10 characters or not"
+      ],
+      "metadata": {
+        "id": "v3wGRzDnR9H-"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "username = input(\"Enter your username: \")\n",
+        "\n",
+        "if len(username) < 10:\n",
+        "    print(\"Username contains less than 10 characters.\")\n",
+        "else:\n",
+        "    print(\"Username contains 10 or more characters.\")\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "WTzAq7ErSgWm",
+        "outputId": "955cf006-592c-487e-c2e8-389c66ee58ee"
+      },
+      "execution_count": 4,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter your username: Ameenashaik123\n",
+            "Username contains 10 or more characters.\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "5 write a program which finds out whether a given name is present in a list or not"
+      ],
+      "metadata": {
+        "id": "fHlWsCS2Syjm"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "names = [\"Ameena\", \"Rahul\", \"Ali\", \"Sara\", \"John\"]\n",
+        "\n",
+        "name = input(\"Enter a name to check: \")\n",
+        "\n",
+        "if name in names:\n",
+        "    print(\"The name is present in the list.\")\n",
+        "else:\n",
+        "    print(\"The name is not present in the list.\")\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "qLl5MXk8UF8Y",
+        "outputId": "31384a3a-6107-40fa-d477-7fe0bbaa3de5"
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a name to check: Dilshad\n",
+            "The name is not present in the list.\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "6 write a program to calculate the grade of a student from his marks from the following scheme:\n",
+        "90-100=>Ex\n",
+        "80-90=>A\n",
+        "70-80=>B\n",
+        "60-70=>C\n",
+        "50-60=>D\n",
+        "<50 =>F"
+      ],
+      "metadata": {
+        "id": "FSRxSDtiULxe"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "marks = int(input(\"Enter your marks: \"))\n",
+        "\n",
+        "if marks >= 90 and marks <= 100:\n",
+        "    print(\"Your grade is Ex\")\n",
+        "elif marks >= 80:\n",
+        "    print(\"Your grade is A\")\n",
+        "elif marks >= 70:\n",
+        "    print(\"Your grade is B\")\n",
+        "elif marks >= 60:\n",
+        "    print(\"Your grade is C\")\n",
+        "elif marks >= 50:\n",
+        "    print(\"Your grade is D\")\n",
+        "elif marks < 50 and marks >= 0:\n",
+        "    print(\"Your grade is F\")\n",
+        "else:\n",
+        "    print(\"Invalid marks\")\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "kBDJ-oteVOzP",
+        "outputId": "8374dbb8-d731-4b92-bad4-e5390e0177fd"
+      },
+      "execution_count": 6,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter your marks: 50\n",
+            "Your grade is D\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "7 write a program to find out whether a given post is talking about \"Harry\" or not  "
+      ],
+      "metadata": {
+        "id": "uXfd9mgMVTYe"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "post = input(\"Enter your post: \")\n",
+        "\n",
+        "if \"Harry\" in post:\n",
+        "    print(\"This post is talking about Harry.\")\n",
+        "else:\n",
+        "    print(\"This post is not talking about Harry.\")\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "OdWTkH27VqpW",
+        "outputId": "66b12a47-bfdd-453e-fd8f-d600db3f5b20"
+      },
+      "execution_count": 7,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter your post: Ameena\n",
+            "This post is not talking about Harry.\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
