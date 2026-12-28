@@ -62,7 +62,7 @@
         "id": "YHAG68-aPRiP",
         "outputId": "7fc8c92c-1d9e-4385-dbb2-f5d420efbeed"
       },
-      "execution_count": 1,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -108,7 +108,7 @@
         "id": "_ez_J5iTQ4H5",
         "outputId": "70429d78-dc80-4786-ad78-2bd873a4dee6"
       },
-      "execution_count": 2,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -154,7 +154,7 @@
         "id": "S8QBFghkR1ze",
         "outputId": "fa9d19ae-6432-45c3-9b8a-5f94582c26f7"
       },
-      "execution_count": 3,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -193,7 +193,7 @@
         "id": "WTzAq7ErSgWm",
         "outputId": "955cf006-592c-487e-c2e8-389c66ee58ee"
       },
-      "execution_count": 4,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -234,7 +234,7 @@
         "id": "qLl5MXk8UF8Y",
         "outputId": "31384a3a-6107-40fa-d477-7fe0bbaa3de5"
       },
-      "execution_count": 5,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -289,7 +289,7 @@
         "id": "kBDJ-oteVOzP",
         "outputId": "8374dbb8-d731-4b92-bad4-e5390e0177fd"
       },
-      "execution_count": 6,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
@@ -322,13 +322,13 @@
         "    print(\"This post is not talking about Harry.\")\n"
       ],
       "metadata": {
+        "id": "OdWTkH27VqpW",
+        "outputId": "66b12a47-bfdd-453e-fd8f-d600db3f5b20",
         "colab": {
           "base_uri": "https://localhost:8080/"
-        },
-        "id": "OdWTkH27VqpW",
-        "outputId": "66b12a47-bfdd-453e-fd8f-d600db3f5b20"
+        }
       },
-      "execution_count": 7,
+      "execution_count": null,
       "outputs": [
         {
           "output_type": "stream",
